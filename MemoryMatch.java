@@ -14,8 +14,12 @@ import javax.swing.SwingConstants;           // Holds the card values while buil
 import javax.swing.SwingUtilities;           // Shuffles the deck randomly.
 import javax.swing.Timer;                    // Provides the deck's list interface.
 
+// booger
+
 // A simple, clickable card matching game with explanations throughout. / // Describes the class for readers and documentation tools.
-public class MemoryMatch {                                              // Defines the main game class.
+public class MemoryMatch {   
+    
+    // Defines the main game class.
 private static final int SIZE = 4;                                      // Sets the board width and height to four cards.
 private static final int CARD_COUNT = SIZE * SIZE;                      // Calculates the total number of cards (16).
 private static final Color BACKGROUND = new Color(25, 35, 55);          // Sets the dark window background color.
